@@ -76,7 +76,7 @@ canvas#bg{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none
 #menuBtn.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
 #menuBtn.open span:nth-child(2){opacity:0;}
 #menuBtn.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
-.tb-title{font-family:'Cormorant Garamond',serif;font-size:1.92rem;font-style:italic;color:rgba(253,248,240,0.5);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.tb-title{font-family:'Cormorant Garamond',serif;font-size:0.92rem;font-style:italic;color:rgba(253,248,240,0.5);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 .tb-nav{display:flex;gap:0.4rem;align-items:center;}
 .nb-btn{background:rgba(201,149,74,0.1);border:1px solid rgba(201,149,74,0.22);color:var(--gold);width:32px;height:32px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1rem;border-radius:2px;flex-shrink:0;transition:background 0.2s;font-family:serif;}
 .nb-btn:hover{background:rgba(201,149,74,0.22);border-color:var(--gold);}
